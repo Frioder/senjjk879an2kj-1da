@@ -1,0 +1,119 @@
+.header{
+    height: 80px;
+    background-color: antiquewhite;
+}
+.header #index{
+    font-size: 36px;
+    color:white;
+    line-height: 80px;
+    margin-left: 100px;
+    font-weight: bold;
+}
+.header #name{
+    position: 100px;
+    color: gray;
+    line-height: 50px;
+    position: absolute;
+    right: 100px;
+
+}
+.middle{
+    width: 1000px;
+    height: 400px;
+    margin: 50px auto;
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 50px 50px;
+}
+.middle #left{
+    height: 300px;
+    flex: 3;
+    background-color: aqua;
+
+}
+.middle ul{
+    list-style: none;
+    padding: 0;
+}
+.show{
+    z-index: 5;
+
+}
+/*.middle #left .image img{
+    width: 600px;
+    height: 300px;
+    position: absolute;
+    top: 190px;
+    left: 250px;
+  /*  display: none;*/
+
+
+}
+.middle #left .btn li{
+    font-size: 45px;
+    position: absolute;
+    top: 40%;
+    transform: translateY(-50%);
+    color: white;
+ /*   background-color: red;*/
+}
+.middle #left .btn #btn-left{
+    right: 80%
+}
+.middle #left .btn #btn-right{
+    right:40%
+}
+.middle #left .circle{
+    flex: 25;
+    margin-left: 450px;
+    /*width: 200px;*/
+    /*height: 40px;*/
+    transform: translateX(-50%);
+    bottom: 5%;
+    margin-top: 275px;
+}
+.middle #left .circle li{
+    width: 10px;
+    height: 10px;
+    background-color: aliceblue;
+    border-radius: 50%;
+    float: left;
+    margin-left: 5px;
+}
+.middle #right{
+    flex: 45px;
+    height: 300px;
+    background-color: gray;
+    margin-left: 20px;
+    border-radius: 20px;
+}
+.middle #right #attr{
+    width: 300px;
+    height: 35px;
+    border: 1px solid gray;
+    border-radius: 200px;
+    outline: none;
+
+}
+.middle #right #attr input,button{
+    width: 200px;
+}
+.middle #right #attr #box{
+    width: 100px;
+    height: 100px;
+    border:  2px solid darkcyan;
+    margin-top: auto;
+    border-radius: 20px;
+    text-align: center;
+    line-height: 100px;
+
+}
+.bottom{
+    height: 100px;
+    width: 2000px;
+    background-color: antiquewhite;
+    position: fixed;
+    bottom: 0px;
+}
